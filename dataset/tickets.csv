@@ -1,0 +1,16 @@
+Ticket,Category,Solution
+Internet is not working,Network,Restart the router and check cables
+WiFi keeps disconnecting,Network,Reconnect to WiFi and restart router
+Computer is very slow,Hardware,Restart the PC and check RAM usage
+Laptop is overheating,Hardware,Clean cooling fan and check ventilation
+Blue screen error,Hardware,Run hardware diagnostics
+Cannot login to email,Software,Reset email password
+Outlook not opening,Software,Repair Outlook installation
+Printer is offline,Hardware,Restart printer and reconnect
+Application crashes on startup,Software,Reinstall the application
+VPN connection failed,Network,Reconnect VPN and check credentials
+Keyboard not working,Hardware,Reconnect keyboard or replace batteries
+Mouse pointer freezes,Hardware,Reconnect mouse
+Unable to install software,Software,Run installer as administrator
+No internet access,Network,Check modem and network settings
+Forgot Windows password,Software,Reset Windows password
